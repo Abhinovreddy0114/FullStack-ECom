@@ -1,0 +1,188 @@
+
+.dashboard-container {
+    max-width: 80rem;
+    
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem 1rem;
+    
+}
+
+.dashboard-header {
+    margin-bottom: 2rem;
+    
+}
+
+.dashboard-title {
+    font-size: 1.875rem;
+    
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.dashboard-subtitle {
+    color: #4b5563;
+    
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    
+    margin-bottom: 2rem;
+    
+}
+
+@media (min-width: 768px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.stat-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0.5rem;
+}
+
+.stat-title {
+    font-size: 0.875rem;
+    
+    font-weight: 500;
+    color: #4b5563;
+    
+}
+
+.stat-icon-wrapper {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    
+}
+
+.stat-icon {
+    width: 1rem;
+    
+    height: 1rem;
+    color: white;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    
+    font-weight: 700;
+}
+
+.stat-description {
+    font-size: 0.75rem;
+    
+    color: #6b7280;
+    
+    margin-top: 0.25rem;
+}
+
+.dashboard-main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    
+}
+
+@media (min-width: 1024px) {
+    .dashboard-main-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.quick-actions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    
+}
+
+.action-btn-content {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.action-icon {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.5rem;
+}
+
+.recent-orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.recent-order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.recent-order-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.order-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-info-id {
+    font-weight: 500;
+}
+
+.order-info-meta {
+    font-size: 0.875rem;
+    
+    color: #6b7280;
+    
+}
+
+.order-status-badge {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    
+    border-radius: 0.25rem;
+    background-color: #dcfce7;
+    
+    color: #166534;
+    
+}
+
+.view-all-link {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.chart-card {
+    margin-top: 1.5rem;
+}
+
+.chart-placeholder {
+    height: 16rem;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9fafb;
+    
+    border-radius: 0.25rem;
+    color: #6b7280;
+}

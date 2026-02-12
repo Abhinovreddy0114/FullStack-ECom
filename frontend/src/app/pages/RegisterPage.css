@@ -1,0 +1,241 @@
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9fafb;
+    
+    padding-top: 3rem;
+    
+    padding-bottom: 3rem;
+    padding-left: 1rem;
+    
+    padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+    .register-container {
+        padding-left: 1.5rem;
+        
+        padding-right: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .register-container {
+        padding-left: 2rem;
+        
+        padding-right: 2rem;
+    }
+}
+
+.register-card {
+    width: 100%;
+    max-width: 42rem;
+    
+}
+
+.register-header-icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+    
+}
+
+.icon-lg {
+    height: 3rem;
+    
+    width: 3rem;
+    
+}
+
+.icon-blue {
+    color: #2563eb;
+    
+}
+
+.icon-green {
+    color: #16a34a;
+    
+}
+
+.register-title {
+    font-size: 1.5rem;
+    
+    text-align: center;
+}
+
+.register-description {
+    text-align: center;
+    color: #6b7280;
+    
+}
+
+.change-account-btn {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+}
+
+.role-selection-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1rem;
+    
+}
+
+@media (min-width: 768px) {
+    .role-selection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.role-card-btn {
+    padding: 1.5rem;
+    
+    border: 2px solid var(--border);
+    border-radius: 0.5rem;
+    
+    background: white;
+    text-align: left;
+    cursor: pointer;
+    transition-property: all;
+    transition-duration: 150ms;
+    width: 100%;
+}
+
+.role-card-btn:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    
+}
+
+.role-card-btn.consumer:hover {
+    border-color: #2563eb;
+    
+}
+
+.role-card-btn.seller:hover {
+    border-color: #16a34a;
+    
+}
+
+.role-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    
+}
+
+.role-icon-wrapper {
+    padding: 1rem;
+    
+    border-radius: 9999px;
+    
+}
+
+.role-icon-wrapper.blue {
+    background-color: #dbeafe;
+    
+}
+
+.role-icon-wrapper.green {
+    background-color: #dcfce7;
+    
+}
+
+.role-icon {
+    height: 2.5rem;
+    
+    width: 2.5rem;
+    
+}
+
+.role-title {
+    font-size: 1.25rem;
+    
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    
+}
+
+.role-desc {
+    color: #4b5563;
+    
+    font-size: 0.875rem;
+    
+    margin: 0;
+}
+
+.role-benefits-list {
+    font-size: 0.875rem;
+    
+    color: #4b5563;
+    
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    
+}
+
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    
+}
+
+.form-group-space-2>*+* {
+    margin-top: 0.5rem;
+    
+}
+
+.address-group {
+    margin-bottom: 0.5rem;
+    
+}
+
+.address-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    
+    margin-bottom: 0.5rem;
+}
+
+.address-zip {
+    margin-top: 0.5rem;
+    
+}
+
+.register-footer {
+    margin-top: 1.5rem;
+    
+    text-align: center;
+    font-size: 0.875rem;
+    
+}
+
+.register-link {
+    color: #2563eb;
+    
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    color: #1d4ed8;
+    
+}

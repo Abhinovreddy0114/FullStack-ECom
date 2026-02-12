@@ -1,0 +1,15 @@
+
+.seller-orders-container {
+    max-width: 80rem;
+    
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem 1rem;
+    
+}
+
+.orders-filter-bar {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}

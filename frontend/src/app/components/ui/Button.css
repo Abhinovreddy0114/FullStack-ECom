@@ -1,0 +1,142 @@
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    
+    white-space: nowrap;
+    border-radius: 0.375rem;
+    
+    font-size: 0.875rem;
+    
+    font-weight: 500;
+    
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+    outline: none;
+    border: 1px solid transparent;
+    
+    cursor: pointer;
+}
+
+.btn:disabled {
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+.btn svg {
+    pointer-events: none;
+    flex-shrink: 0;
+}
+
+.btn:focus-visible {
+    border-color: var(--ring);
+    outline: 2px solid var(--ring);
+    
+}
+
+.btn-variant-default {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+.btn-variant-default:hover {
+    opacity: 0.9;
+    
+}
+
+.btn-variant-destructive {
+    background-color: var(--destructive);
+    color: white;
+}
+
+.btn-variant-destructive:hover {
+    opacity: 0.9;
+}
+
+.btn-variant-outline {
+    border-color: var(--border);
+    
+    background-color: var(--background);
+    
+    color: var(--foreground);
+    
+}
+
+.btn-variant-outline:hover {
+    background-color: var(--accent);
+    
+    color: var(--accent-foreground);
+    
+}
+
+.btn-variant-secondary {
+    background-color: var(--secondary);
+    color: var(--secondary-foreground);
+}
+
+.btn-variant-secondary:hover {
+    opacity: 0.8;
+    
+}
+
+.btn-variant-ghost {
+    background-color: transparent;
+    color: inherit;
+}
+
+.btn-variant-ghost:hover {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+}
+
+.btn-variant-link {
+    color: var(--primary);
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.btn-variant-link:hover {
+    text-decoration: underline;
+}
+
+.btn-size-default {
+    height: 2.25rem;
+    
+    padding-left: 1rem;
+    
+    padding-right: 1rem;
+    padding-top: 0.5rem;
+    
+    padding-bottom: 0.5rem;
+}
+
+.btn-size-sm {
+    height: 2rem;
+    
+    border-radius: 0.375rem;
+    
+    padding-left: 0.75rem;
+    
+    padding-right: 0.75rem;
+    font-size: 0.75rem;
+}
+
+.btn-size-lg {
+    height: 2.5rem;
+    
+    border-radius: 0.375rem;
+    padding-left: 1.5rem;
+    
+    padding-right: 1.5rem;
+}
+
+.btn-size-icon {
+    height: 2.25rem;
+    
+    width: 2.25rem;
+    padding: 0;
+    border-radius: 0.375rem;
+}
